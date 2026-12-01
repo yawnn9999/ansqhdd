@@ -99,7 +99,7 @@
         text-indent: 5mm;
         }
             .text img {
-            width: 100%;
+            width: 80%;
             max-width: 100%;
             height: auto;
             display: block;
@@ -119,6 +119,13 @@
             text-align: center;
             line-height: 150%;
             }
+                .text figcaption {
+                width: 80%;
+                margin: 0 auto;
+                }
+                .exgrid figcaption {
+                line-height: 190%;
+                }
             .text blockquote {
             font-size: 10pt;
             margin: auto 40px auto 40px;
@@ -128,24 +135,27 @@
             color: black;
             text-decoration: none;
             }
-            .grid {
+            sup {
+            line-height: 0;
+            vertical-align: baseline;
+            position: relative;
+            top: -0.5em;
+            }
+            .exgrid .grid {
             display: grid;
             grid-template-columns: repeat(2, 1fr);
-            gap: 10px;
-            width: 100%;
+            gap: 12px;
+            width: 80%;
             max-width: 100%;
+            margin: 30px auto 5px auto;
             }
-            .tile {
-            position: relative;
-            aspect-ratio: 1 / 1;
-            overflow: hidden;
-            }
-            .tile img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            display: block;
-            }
+                .exgrid figcaption {
+                line-height: 190%;
+                }
+                .exgrid .grid img {
+                width: 100%;
+                padding: 0;
+                }
             p.subtitle {font-weight: 450;}
         .footnotes{
         font-size: 10pt;

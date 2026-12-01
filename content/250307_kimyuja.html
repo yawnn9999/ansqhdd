@@ -118,6 +118,13 @@
             text-align: center;
             line-height: 150%;
             }
+                .text figcaption {
+                width: 80%;
+                margin: 0 auto;
+                }
+                .exgrid figcaption {
+                line-height: 190%;
+                }
             .text blockquote {
             font-size: 10pt;
             margin: auto 40px auto 40px;
@@ -133,13 +140,22 @@
             position: relative;
             top: -0.5em;
             }
-            .grid {
+            .exgrid .grid {
             display: grid;
             grid-template-columns: repeat(2, 1fr);
-            gap: 10px;
-            width: 100%;
+            gap: 12px;
+            width: 80%;
             max-width: 100%;
+            margin: 30px auto 5px auto;
             }
+                .exgrid figcaption {
+                line-height: 190%;
+                }
+                .exgrid .grid img {
+                width: 100%;
+                padding: 0;
+                }
+            p.subtitle {font-weight: 450;}
         .footnotes{
         font-size: 10pt;
         font-weight: 320;
